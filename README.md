@@ -7,7 +7,7 @@ A single-page website that shows every car wash within a 5 km radius of your loc
 - Interactive Leaflet map with the 5 km radius and numbered pins
 - List sorted by distance with hours, type, directions, phone and website links
 - Filters: Automatic, Self-service, Hand wash, Open 24/7
-- Mobile-friendly, with dark mode
+- Mobile-friendly, with a light/dark mode toggle (remembers your choice; follows your device setting until you pick one)
 
 ## Run it
 
